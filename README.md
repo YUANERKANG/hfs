@@ -54,7 +54,7 @@ Runs on: Windows, Linux, macOS, FreeBSD, Android
 
 If you need [Docker installation](https://github.com/damienzonly/hfs-docker) or [Service installation](https://github.com/rejetto/hfs/wiki/Service-installation), click the links.
 
-Minimum Windows version required is 10 or Server 2019. If you have a previous version, you can still follow instructions for [Other systems](#other-systems)  
+Minimum Windows version required is 10 (including Windows 11) or Server 2019 (and newer). If you have a previous version, you can still follow instructions for [Other systems](#other-systems)  
 
 1. go to https://github.com/rejetto/hfs/releases
 2. click on `Assets`
